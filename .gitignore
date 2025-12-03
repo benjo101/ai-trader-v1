@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# virtual environments
+venv/
+env/
+.venv/
+
+# model weights
+models/checkpoints/*.pt
+
+# datasets
+data/raw/*
+data/processed/*
+
+# system files
+.DS_Store
+
+# VSCode
+.vscode/
+
+# cache files
+*.cache
+*.log
